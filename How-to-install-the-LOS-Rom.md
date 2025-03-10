@@ -7,7 +7,7 @@ And the rom itself (https://github.com/jasiek1232/Motorola-edge-30-neo-Roms/rele
 5. In CMD type in "fastboot boot (put the TWRP image here)"
 6. After TWRP boots click Advanced > ADB Sidelaod
 7. In CMD type in "adb sideload (put the LineageOS package here)", it might say "Signature Verification Failed Install Anyway?" click Yes
-8. after it installs reboot it and your good to go :)
+8. After it installs reboot it and your good to go :)
 (Optional) 
 If you want gapps (Google apps) then
 1. Download mind the gapps (https://mindthegapps.com) and copy the package to the platform tools folder
