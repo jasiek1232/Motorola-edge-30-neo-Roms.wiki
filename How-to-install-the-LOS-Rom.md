@@ -3,7 +3,7 @@
 Download the SDK platform tools (https://developer.android.com/tools/releases/platform-tools) 
 And the rom itself (https://github.com/jasiek1232/Motorola-edge-30-neo-Roms/releases)
 3. Extract the SDK platform tools, copy the rom and TWRP to the platform tools folder and open CMD in the platform tools folder
-4. reboot your phone while holding the volume down button and connect your phone to your PC
+4. Reboot your phone while holding the volume down button and connect your phone to your PC
 5. In CMD type in "fastboot boot (put the TWRP image here)"
 6. After TWRP boots click Advanced > ADB Sidelaod
 7. In CMD type in "adb sideload (put the LineageOS package here)", it might say "Signature Verification Failed Install Anyway?" click Yes
